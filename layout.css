@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <title>HTML Coding Practice</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital@0;1&family=Comfortaa:wght@300;400&family=Itim&family=Nanum+Gothic&family=Nanum+Pen+Script&family=Numans&family=Nunito+Sans:ital@0;1&family=Pangolin&family=Raleway&family=Shadows+Into+Light&display=swap" rel="stylesheet">
+  </head>
+  </html>
+<style>
+
+
+
+.Baslsamiq {
+  font-family:'Baslsamiq Sans', cursive;
+}
+
+.header {
+  background-color: black;
+  color: white;
+  width: 1500px;
+  height: 725px;
+  font-family: 'Baslsamiq', cursive;
+  text-align: center;
+}
+</style>
+
+<div class="header">
+   <h1>HTML Coding Practice</h1>
